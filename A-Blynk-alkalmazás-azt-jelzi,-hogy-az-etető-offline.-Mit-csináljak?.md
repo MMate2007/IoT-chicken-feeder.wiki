@@ -1,0 +1,1 @@
+Ellenőrizzük, hogy van-e internetkapcsolat, világít-e az ethernet csatlakozónál a sárga LED lámpa. Ha igen akkor előfordulhat, hogy "lefagyott" az etető. Ilyenkor indítsuk újra!
