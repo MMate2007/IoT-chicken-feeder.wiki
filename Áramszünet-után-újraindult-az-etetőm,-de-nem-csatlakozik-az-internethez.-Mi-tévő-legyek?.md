@@ -1,0 +1,1 @@
+Kell egy kis idő míg a router elindul. Az etető néhány ideig próbálkozik csatlakozni a hálózathoz, de ha nem sikerül akkor abbahagyja a próbálkozást. Ezt jelzi a két kis LED lámpa az Ethernet csatlakozónál. Ha nem világítanak akkor nem sikerült csatlakozni az internethez. Ekkor indítsuk újra az etetőt!
